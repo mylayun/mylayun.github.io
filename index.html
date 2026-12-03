@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1804007142918873" crossorigin="anonymous"></script>
 <meta name="description" content="Myla의 개인 프로젝트와 기록. 직접 만든 도구, 정보와 경험을 담은 글, 영상들을 모읍니다.">
-<meta name="theme-color" content="#fbfaf7">
+<meta name="theme-color" content="#FDFEFF">
 <title>Myla — 만들고, 기록하고, 나누는 곳</title>
 <style>
-:root{--paper:#fbfaf7;--ink:#202321;--muted:#717570;--line:#e7e5df;--green:#315f4d;--pale:#f2f1eb}
+:root{--paper:#FDFEFF;--ink:#242A33;--muted:#626F7D;--disabled:#929CA8;--line:#E5E9EF;--brand:#667FA9;--mint:#49BBA0;--pink:#E878A0;--gold:#DDA63F;--card:#F5F7FA;--error:#B64F60}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman","Apple SD Gothic Neo","Noto Serif KR",serif;-webkit-font-smoothing:antialiased}
@@ -17,9 +17,9 @@ a{color:inherit}
 header{border-bottom:1px solid var(--line)}
 .nav{height:76px;display:flex;align-items:center;justify-content:space-between;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
 .logo{font-size:15px;font-weight:850;letter-spacing:.13em;text-decoration:none}
-.nav-links{display:flex;gap:28px;align-items:center;font-size:13px;color:#555;text-decoration:none}
+.nav-links{display:flex;gap:28px;align-items:center;font-size:13px;color:var(--muted);text-decoration:none}
 .nav-links a{text-decoration:none}
-.nav-links a:hover,.text-link:hover{color:var(--green)}
+.nav-links a:hover,.text-link:hover{color:var(--brand)}
 .hero{padding:112px 0 92px;max-width:800px}
 .eyebrow{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--green);font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
 h1{max-width:760px;margin:22px 0;font-size:clamp(42px,7vw,76px);font-weight:500;letter-spacing:-.055em;line-height:1.12}
@@ -30,10 +30,10 @@ h1{max-width:760px;margin:22px 0;font-size:clamp(42px,7vw,76px);font-weight:500;
 h2{margin:0;font-size:30px;font-weight:500;letter-spacing:-.04em}
 .section-head p{margin:8px 0 0;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;line-height:1.7}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.card{min-height:218px;padding:24px;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;transition:transform .18s ease,border-color .18s ease}
-a.card:hover{transform:translateY(-3px);border-color:#b9c7be}
+.card{min-height:218px;padding:24px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none;transition:transform .18s ease,border-color .18s ease}
+a.card:hover{transform:translateY(-3px);border-color:var(--brand)}
 .card-label{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--green);font-size:11px;font-weight:750;letter-spacing:.08em}
-.card h3{margin:34px 0 10px;font-size:23px;font-weight:500;letter-spacing:-.035em}
+.imax-label{color:var(--mint)}.coffee-label{color:var(--pink)}.future-label{color:var(--gold)}\n.card h3{margin:34px 0 10px;font-size:23px;font-weight:500;letter-spacing:-.035em}
 .card p{margin:0;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;line-height:1.75}
 .card-arrow{float:right;color:var(--green)}
 .writing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -41,7 +41,7 @@ a.card:hover{transform:translateY(-3px);border-color:#b9c7be}
 .writing-item .meta{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--muted);font-size:11px}
 .writing-item h3{margin:10px 0 8px;font-size:20px;font-weight:500}
 .writing-item p{margin:0;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;line-height:1.7}
-.note{padding:30px;border-radius:10px;background:var(--pale);color:#666;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:14px;line-height:1.8}
+.note{padding:30px;border-radius:10px;background:var(--card);color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:14px;line-height:1.8}
 .socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .social{display:inline-block;padding:11px 15px;border:1px solid var(--line);border-radius:6px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;text-decoration:none}
 footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:12px}
@@ -62,9 +62,9 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 <section class="section" id="projects">
 <div class="section-head"><div><div class="eyebrow">PROJECTS</div><h2>만든 것</h2><p>불편함을 해결하거나 호기심을 실험하며 만든 작은 도구들.</p></div></div>
 <div class="grid">
-<a class="card" href="/imax/"><span class="card-label">WEB TOOL · IMAX</span><span class="card-arrow" aria-hidden="true">↗</span><h3>IMAX 좌석 추천</h3><p>상영관별 실제 좌석 배치와 추천 기준을 바탕으로 좌석을 살펴보는 도구.</p></a>
-<a class="card" href="/driptime/"><span class="card-label">WEB TOOL · COFFEE</span><span class="card-arrow" aria-hidden="true">↗</span><h3>핸드드립 타이머</h3><p>추출 과정을 단계별로 따라갈 수 있도록 만든 브루잉 타이머.</p></a>
-<div class="card"><span class="card-label">IN PROGRESS</span><h3>다음 실험을 준비 중</h3><p>아이디어를 직접 만들어보고 이곳에 하나씩 추가할 예정입니다.</p></div>
+<a class="card" href="/imax/"><span class="card-label imax-label">WEB TOOL · IMAX</span><span class="card-arrow" aria-hidden="true">↗</span><h3>IMAX 좌석 추천</h3><p>상영관별 실제 좌석 배치와 추천 기준을 바탕으로 좌석을 살펴보는 도구.</p></a>
+<a class="card" href="/driptime/"><span class="card-label coffee-label">WEB TOOL · COFFEE</span><span class="card-arrow" aria-hidden="true">↗</span><h3>핸드드립 타이머</h3><p>추출 과정을 단계별로 따라갈 수 있도록 만든 브루잉 타이머.</p></a>
+<div class="card"><span class="card-label future-label">IN PROGRESS</span><h3>다음 실험을 준비 중</h3><p>아이디어를 직접 만들어보고 이곳에 하나씩 추가할 예정입니다.</p></div>
 </div>
 </section>
 <section class="section" id="journal">
