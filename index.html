@@ -1,30 +1,86 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1804007142918873" crossorigin="anonymous"></script>
-  <meta name="description" content="Myla의 파일럿 공간. 하고 싶은 것을 만들고, 만든 것을 나누는 공간입니다.">
-  <title>Myla의 파일럿 공간</title>
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f6f6f3;color:#171717;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-    main{width:min(100%,460px);padding:40px 24px;text-align:center}
-    .brand{font-size:14px;font-weight:900;letter-spacing:.14em;margin-bottom:56px}
-    h1{margin:0 0 12px;font-size:34px;letter-spacing:-.05em}
-    p{margin:0;color:#777;font-size:15px;line-height:1.7}
-    a{display:block;margin-top:38px;padding:17px 20px;border-radius:15px;background:#111;color:#fff;text-decoration:none;font-size:16px;font-weight:800}
-    .privacy-link{display:inline-block;margin-top:26px;padding:4px;background:none;color:#777;font-size:12px;font-weight:400;text-decoration:underline;border-radius:0}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1804007142918873" crossorigin="anonymous"></script>
+<meta name="description" content="Myla의 개인 프로젝트와 기록. 직접 만든 도구, 정보와 경험을 담은 글, 영상들을 모읍니다.">
+<meta name="theme-color" content="#fbfaf7">
+<title>Myla — 만들고, 기록하고, 나누는 곳</title>
+<style>
+:root{--paper:#fbfaf7;--ink:#202321;--muted:#717570;--line:#e7e5df;--green:#315f4d;--pale:#f2f1eb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman","Apple SD Gothic Neo","Noto Serif KR",serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(100% - 48px,1040px);margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.logo{font-size:15px;font-weight:850;letter-spacing:.13em;text-decoration:none}
+.nav-links{display:flex;gap:28px;align-items:center;font-size:13px;color:#555;text-decoration:none}
+.nav-links a{text-decoration:none}
+.nav-links a:hover,.text-link:hover{color:var(--green)}
+.hero{padding:112px 0 92px;max-width:800px}
+.eyebrow{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--green);font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+h1{max-width:760px;margin:22px 0;font-size:clamp(42px,7vw,76px);font-weight:500;letter-spacing:-.055em;line-height:1.12}
+.hero p{max-width:600px;margin:0;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:17px;line-height:1.9}
+.hero-link{display:inline-flex;align-items:center;gap:8px;margin-top:32px;color:var(--green);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:14px;font-weight:700;text-decoration:none}
+.section{padding:64px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:26px}
+h2{margin:0;font-size:30px;font-weight:500;letter-spacing:-.04em}
+.section-head p{margin:8px 0 0;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{min-height:218px;padding:24px;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;transition:transform .18s ease,border-color .18s ease}
+a.card:hover{transform:translateY(-3px);border-color:#b9c7be}
+.card-label{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--green);font-size:11px;font-weight:750;letter-spacing:.08em}
+.card h3{margin:34px 0 10px;font-size:23px;font-weight:500;letter-spacing:-.035em}
+.card p{margin:0;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;line-height:1.75}
+.card-arrow{float:right;color:var(--green)}
+.writing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.writing-item{padding:22px 0;border-top:1px solid var(--line)}
+.writing-item .meta{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--muted);font-size:11px}
+.writing-item h3{margin:10px 0 8px;font-size:20px;font-weight:500}
+.writing-item p{margin:0;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;line-height:1.7}
+.note{padding:30px;border-radius:10px;background:var(--pale);color:#666;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:14px;line-height:1.8}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.social{display:inline-block;padding:11px 15px;border:1px solid var(--line);border-radius:6px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:13px;text-decoration:none}
+footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:12px}
+footer .foot{display:flex;justify-content:space-between;gap:16px}
+@media(max-width:700px){.wrap{width:min(100% - 36px,560px)}.nav{height:64px}.nav-links{gap:13px;font-size:11px}.hero{padding:78px 0 64px}.hero p{font-size:15px}.section{padding:48px 0}.grid{grid-template-columns:1fr}.card{min-height:170px}.card h3{margin-top:24px}.writing{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}footer .foot{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
 </head>
 <body>
-  <main>
-    <div class="brand">MYLA</div>
-    <h1>Myla의 파일럿 공간</h1>
-    <p>하고 싶은 것을 만들고,<br>만든 것을 나누는 공간입니다.</p>
-    <a href="/imax/">IMAX 좌석 분석하기 →</a>
-    <a href="/driptime/" style="margin-top:14px;background:#2F6B5F">핸드드립 타이머 시작하기 →</a>
-    <a class="privacy-link" href="/privacy/">개인정보처리방침</a>
-  </main>
+<header><div class="wrap nav"><a class="logo" href="/">MYLA</a><nav class="nav-links" aria-label="주요 메뉴"><a href="#projects">프로젝트</a><a href="#journal">기록</a><a href="#videos">영상</a><a href="#about">소개</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">A PERSONAL PROJECT JOURNAL</div>
+<h1>만들어 보고,<br>경험하고, 기록합니다.</h1>
+<p>새로운 도구를 만들고, 궁금한 것을 직접 해보고, 그 과정에서 배운 것들을 나눕니다. 이곳은 여러 시도와 관심사를 모아가는 개인 공간입니다.</p>
+<a class="hero-link" href="#projects">둘러보기 <span aria-hidden="true">↓</span></a>
+</section>
+<section class="section" id="projects">
+<div class="section-head"><div><div class="eyebrow">PROJECTS</div><h2>만든 것</h2><p>불편함을 해결하거나 호기심을 실험하며 만든 작은 도구들.</p></div></div>
+<div class="grid">
+<a class="card" href="/imax/"><span class="card-label">WEB TOOL · IMAX</span><span class="card-arrow" aria-hidden="true">↗</span><h3>IMAX 좌석 추천</h3><p>상영관별 실제 좌석 배치와 추천 기준을 바탕으로 좌석을 살펴보는 도구.</p></a>
+<a class="card" href="/driptime/"><span class="card-label">WEB TOOL · COFFEE</span><span class="card-arrow" aria-hidden="true">↗</span><h3>핸드드립 타이머</h3><p>추출 과정을 단계별로 따라갈 수 있도록 만든 브루잉 타이머.</p></a>
+<div class="card"><span class="card-label">IN PROGRESS</span><h3>다음 실험을 준비 중</h3><p>아이디어를 직접 만들어보고 이곳에 하나씩 추가할 예정입니다.</p></div>
+</div>
+</section>
+<section class="section" id="journal">
+<div class="section-head"><div><div class="eyebrow">JOURNAL</div><h2>글과 기록</h2><p>알아본 정보, 직접 해본 경험, 과정에서 얻은 생각을 씁니다.</p></div></div>
+<div class="writing"><article class="writing-item"><div class="meta">정보와 배움</div><h3>궁금한 것을 찾아보고 정리합니다</h3><p>직접 조사한 내용과 알아두면 유용한 정보를 이해하기 쉽게 기록합니다.</p></article><article class="writing-item"><div class="meta">경험과 후기</div><h3>직접 해본 것의 과정을 남깁니다</h3><p>잘된 점과 아쉬웠던 점, 다음에 시도해볼 일을 솔직하게 씁니다.</p></article></div>
+<div class="note">새 글은 준비되는 대로 이곳에 게시할게요. 관심사와 프로젝트가 늘어나면 주제별로 차근차근 정리합니다.</div>
+</section>
+<section class="section" id="videos">
+<div class="section-head"><div><div class="eyebrow">VIDEOS</div><h2>영상</h2><p>유튜브 영상과 앞으로 만들 콘텐츠를 주제별로 모읍니다.</p></div></div>
+<div class="note">영상 목록은 채널 연결 후 추가할 예정입니다. 리뷰, 기록, 프로젝트 등 영상 주제별로 찾아볼 수 있게 정리합니다.</div>
+<div class="socials"><a class="social" href="#videos">YouTube · 준비 중</a><a class="social" href="#videos">Instagram · 준비 중</a></div>
+</section>
+<section class="section" id="about">
+<div class="eyebrow">ABOUT</div><h2 style="margin-top:12px">시도와 기록을 모으는 곳</h2><p style="max-width:650px;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-size:14px;line-height:1.9">한 가지 주제에 머무르기보다, 직접 만들어보고 경험한 것들을 꾸준히 쌓아갑니다. 이 사이트도 그 시도 중 하나입니다.</p>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© Myla</span><a href="/privacy/">개인정보처리방침</a></div></footer>
 </body>
 </html>
