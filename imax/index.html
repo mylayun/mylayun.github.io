@@ -28,12 +28,21 @@ button,input,select{font:inherit}.app{width:min(calc(100% - 48px),1040px);margin
 .save{background:var(--card);color:var(--brand);border:1px solid var(--brand);margin-top:18px}.retry{background:var(--card);color:var(--text);border:1px solid var(--line);margin-top:10px}
 @media(max-width:760px){.app{width:min(calc(100% - 36px),560px)}.screen{padding:24px 0 40px}.brand{margin-bottom:44px}.form{display:block}.form .label{margin-top:18px}.form #seatLabel{margin-top:18px!important}.form .btn{margin-top:14px}.result-capture{display:block}.section{padding:16px}.result-top{margin-bottom:18px}}
 @media(max-width:420px){.app{width:calc(100% - 32px)}.hero h1{font-size:36px}.form .select,.form .input{height:50px}.score-card{padding:20px}.grade{font-size:46px}}
+
+.site-header{position:sticky;top:0;z-index:100;border-bottom:1px solid var(--line, var(--track));background:rgba(253,254,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.site-header .nav{width:min(100% - 48px,1040px);height:76px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.site-header .brand-lockup{display:flex;align-items:center;gap:14px;min-width:0}.site-header .logo{font-size:14px;font-weight:850;letter-spacing:.12em;text-decoration:none;white-space:nowrap;color:var(--text,#242A33)}
+.site-header .current-location{border-left:1px solid var(--line,var(--track));padding-left:14px;color:var(--muted,var(--secondary));font-size:12px;white-space:nowrap}
+.site-header .nav-links{display:flex;gap:28px;align-items:center;font-size:13px;color:var(--muted,var(--secondary));text-decoration:none}.site-header .nav-links a{text-decoration:none;color:inherit}.site-header .nav-links a:hover{color:var(--brand,var(--accent))}
+.site-header .project-menu{position:relative}.site-header .project-menu>a{display:inline-block}.site-header .project-dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:220px;padding:8px;background:#fff;border:1px solid var(--line,var(--track));border-radius:12px;box-shadow:0 12px 32px #242a331a;z-index:120}.site-header .project-menu:hover .project-dropdown,.site-header .project-menu:focus-within .project-dropdown,.site-header .project-menu.open .project-dropdown{display:grid}.site-header .project-dropdown a{display:block;padding:11px 12px;border-radius:8px;color:var(--text,#242A33);white-space:nowrap}.site-header .project-dropdown a:hover,.site-header .project-dropdown a:focus-visible{background:var(--card);color:var(--brand,var(--accent))}.site-header .nav-links a.blog-link{padding:9px 14px;border:1px solid var(--line,var(--track));border-radius:999px;background:var(--card);color:var(--brand,var(--accent));font-weight:700}.site-header .nav-links a.blog-link:hover{border-color:var(--brand,var(--accent));background:#fff}
+.site-footer{border-top:1px solid var(--line,var(--track));padding:28px 0 42px;color:var(--muted,var(--secondary));font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:12px}.site-footer .foot{width:min(100% - 48px,1040px);margin:auto;display:flex;justify-content:space-between;gap:16px}.site-footer a{color:inherit;text-underline-offset:3px}
+@media(max-width:700px){.site-header .nav{width:calc(100% - 36px);height:auto;min-height:64px;gap:12px;flex-wrap:wrap;padding-block:10px}.site-header .brand-lockup{gap:8px}.site-header .logo{font-size:11px;letter-spacing:.09em}.site-header .current-location{padding-left:8px;font-size:10px}.site-header .nav-links{gap:10px;font-size:11px}.site-header .nav-links a.blog-link{padding:7px 10px}.site-footer .foot{width:calc(100% - 36px);flex-direction:column}}
 </style>
 </head>
 <body>
+<header class="site-header"><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">IMAX 좌석 추천</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">IMAX 좌석 추천 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a class="blog-link" href="/blog/">블로그</a></nav></div></header>
 <div class="app">
 <section id="home" class="screen">
-  <div class="brand"><a href="/" style="color:var(--brand);text-decoration:none">← MYLA</a><span style="display:block;color:var(--disabled);font-size:11px;letter-spacing:.1em;margin-top:6px">MDSPOTY</span></div>
   <div class="hero"><h1>아이맥스 명당,<br>내 좌석은 몇 점일까?</h1><p>CGV 아이맥스 좌석 추천 정보를 바탕으로 상영관과 좌석 위치를 분석해 점수와 등급을 알려드려요. 용산·천호·광교 등 전국 IMAX 극장의 좌석을 확인해 보세요.</p></div>
   <div class="form">
     <div class="label">상영관</div>
@@ -309,6 +318,7 @@ $("seatInput").addEventListener("keydown",e=>{if(e.key==="Enter")analyze()});
 $("back").onclick=$("retry").onclick=()=>{$("result").classList.add("hidden");$("home").classList.remove("hidden");};
 window.addEventListener("resize",()=>{if(!$("result").classList.contains("hidden")&&!THEATERS[$("theater").value].infoOnly){const id=$("resultSeat").textContent;renderMap($("theater").value,id)}});
 </script>
-<footer style="text-align:center;padding:16px 20px 28px;font-size:12px;color:var(--muted)"><a href="/privacy/" style="color:inherit;text-underline-offset:3px">개인정보처리방침</a></footer>
+<footer class="site-footer"><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">개인정보처리방침</a></div></footer>
+<script>const pm=document.getElementById('project-menu'),pt=pm.querySelector(':scope > a');pt.addEventListener('click',e=>{if(matchMedia('(hover: none)').matches&&!pm.classList.contains('open')){e.preventDefault();pm.classList.add('open');pt.setAttribute('aria-expanded','true')}});document.addEventListener('click',e=>{if(!pm.contains(e.target)){pm.classList.remove('open');pt.setAttribute('aria-expanded','false')}});</script>
 </body>
 </html>
