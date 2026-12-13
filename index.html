@@ -55,37 +55,17 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location" id="current-location">프로젝트</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/#projects" target="_blank" rel="noopener noreferrer" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/" target="_blank" rel="noopener noreferrer">IMAX 좌석 추천 ↗</a><a href="/driptime/" target="_blank" rel="noopener noreferrer">핸드드립 타이머 ↗</a></div></div><a href="/#videos" target="_blank" rel="noopener noreferrer">영상</a><a href="/#about" target="_blank" rel="noopener noreferrer">소개</a><a class="blog-link" href="/blog/" target="_blank" rel="noopener noreferrer">블로그 ↗</a></nav></div></header>
+<header><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">홈</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">IMAX 좌석 추천 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a class="blog-link" href="/blog/">블로그</a></nav></div></header>
 <main class="wrap">
 <section class="hero">
 <div class="eyebrow">THE MYLA WORKS · MYLA 작업실</div>
 <h1>만들어 보고,<br>경험하고, 기록합니다.</h1>
 <p>안녕하세요, 마일라입니다. The Myla Works에 오신 것을 환영합니다. 이곳에는 제가 직접 만들고 시도한 것들, 일상에서 발견한 정보와 경험을 차곡차곡 나눕니다. 방문해 주셔서 감사합니다.</p>
-<a class="hero-link" href="#projects">둘러보기 <span aria-hidden="true">↓</span></a>
+<a class="hero-link" href="/projects/">프로젝트 둘러보기 <span aria-hidden="true">→</span></a>
 </section>
-<section class="section" id="projects">
-<div class="section-head"><div><div class="eyebrow">PROJECTS</div><h2>만든 것</h2><p>불편함을 해결하거나 호기심을 실험하며 만든 작은 도구들.</p></div></div>
-<div class="grid">
-<a class="card" href="/imax/"><span class="card-label imax-label">WEB TOOL · IMAX</span><span class="card-arrow" aria-hidden="true">↗</span><h3>IMAX 좌석 추천</h3><p>상영관별 실제 좌석 배치와 추천 기준을 바탕으로 좌석을 살펴보는 도구.</p></a>
-<a class="card" href="/driptime/"><span class="card-label coffee-label">WEB TOOL · COFFEE</span><span class="card-arrow" aria-hidden="true">↗</span><h3>핸드드립 타이머</h3><p>추출 과정을 단계별로 따라갈 수 있도록 만든 브루잉 타이머.</p></a>
-</div>
-</section>
-<section class="section" id="videos">
-<div class="section-head"><div><div class="eyebrow">VIDEOS</div><h2>영상</h2><p>유튜브 영상과 앞으로 만들 콘텐츠를 주제별로 모읍니다.</p></div></div>
-<div class="note">영상 목록은 채널 연결 후 추가할 예정입니다. 리뷰, 기록, 프로젝트 등 영상 주제별로 찾아볼 수 있게 정리합니다.</div>
-<div class="socials"><a class="social" href="#videos">YouTube · 준비 중</a><a class="social" href="#videos">Instagram · 준비 중</a></div>
-</section>
-<section class="section" id="about">
-<div class="eyebrow">ABOUT</div><h2 style="margin-top:12px">시도와 기록을 모으는 곳</h2><p style="max-width:650px;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-size:14px;line-height:1.9">직접 만들고 시도한 것들, 일상에서 발견한 정보와 경험을 이곳에 차곡차곡 나눕니다.</p>
-</section>
+
 </main>
-<footer><div class="wrap foot"><span>© The Myla Works</span><a href="/privacy/">개인정보처리방침</a></div></footer>
-<script>
-const locationNames={projects:"프로젝트",videos:"영상",about:"소개"};
-const locationLabel=document.getElementById("current-location");
-const sections=Object.keys(locationNames).map(id=>document.getElementById(id)).filter(Boolean);
-if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(visible)locationLabel.textContent=locationNames[visible.target.id]}, {rootMargin:"-18% 0px -65% 0px",threshold:[0,.1,.25,.5]});sections.forEach(section=>observer.observe(section));}
-const projectMenu=document.getElementById("project-menu");const projectTrigger=projectMenu.querySelector(":scope > a");projectTrigger.addEventListener("click",event=>{if(matchMedia("(hover: none)").matches&&!projectMenu.classList.contains("open")){event.preventDefault();projectMenu.classList.add("open");projectTrigger.setAttribute("aria-expanded","true");}});document.addEventListener("click",event=>{if(!projectMenu.contains(event.target)){projectMenu.classList.remove("open");projectTrigger.setAttribute("aria-expanded","false");}});
-</script>
+<footer><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">개인정보처리방침</a></div></footer>
+<script>const pm=document.getElementById("project-menu"),pt=pm.querySelector(":scope > a");pt.addEventListener("click",e=>{if(matchMedia("(hover: none)").matches&&!pm.classList.contains("open")){e.preventDefault();pm.classList.add("open");pt.setAttribute("aria-expanded","true")}});document.addEventListener("click",e=>{if(!pm.contains(e.target)){pm.classList.remove("open");pt.setAttribute("aria-expanded","false")}});</script>
 </body>
 </html>
