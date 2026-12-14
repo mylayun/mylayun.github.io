@@ -98,7 +98,7 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 </head>
 <body>
-<header><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">Home</span></div><nav class="nav-links" aria-label="Main navigation"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">Projects</a><div class="project-dropdown" aria-label="Project shortcuts"><a href="/imax/">IMAX Seat Guide ↗</a><a href="/driptime/">Pour-over Timer ↗</a></div></div><a href="/videos/">Videos</a><a href="/blog/">Blog</a><a class="language-link" href="/" lang="ko" aria-label="Korean version">한국어</a></nav></div></header>
+<header><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/en/">THE MYLA WORKS</a><span class="current-location">Home</span></div><nav class="nav-links" aria-label="Main navigation"><div class="project-menu" id="project-menu"><a href="/en/projects/" aria-haspopup="true" aria-expanded="false">Projects</a><div class="project-dropdown" aria-label="Project shortcuts"><a href="/en/imax/">IMAX Seat Guide ↗</a><a href="/en/driptime/">Pour-over Timer ↗</a></div></div><a href="/en/videos/">Videos</a><a href="/en/blog/">Blog</a><a class="language-link" href="/" lang="ko" aria-label="Korean version">한국어</a></nav></div></header>
 <main class="wrap">
 <section class="about" aria-labelledby="about-title">
 <h1 class="about-title" id="about-title">About <strong>The Myla Works</strong></h1>
@@ -119,7 +119,7 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 </section>
 
 </main>
-<footer><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">Privacy</a></div></footer>
+<footer><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/en/privacy/">Privacy</a></div></footer>
 <script>const portrait=document.getElementById("about-photo"),placeholder=document.getElementById("photo-placeholder");const revealPortrait=()=>{portrait.classList.add("is-loaded");placeholder.hidden=true};if(portrait.complete&&portrait.naturalWidth>0)revealPortrait();else portrait.addEventListener("load",revealPortrait,{once:true});const pm=document.getElementById("project-menu"),pt=pm.querySelector(":scope > a");pt.addEventListener("click",e=>{if(matchMedia("(hover: none)").matches&&!pm.classList.contains("open")){e.preventDefault();pm.classList.add("open");pt.setAttribute("aria-expanded","true")}});document.addEventListener("click",e=>{if(!pm.contains(e.target)){pm.classList.remove("open");pt.setAttribute("aria-expanded","false")}});</script>
 </body>
 </html>
