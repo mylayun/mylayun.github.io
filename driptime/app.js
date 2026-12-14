@@ -1,6 +1,6 @@
 const $ = id => document.getElementById(id);
 const timer = new BrewTimer();
-let language = 'ko', base, selected, dose, lastIndex = -1, autoFollow = true, cards = [];
+let language = document.documentElement.lang === 'en' ? 'en' : 'ko', base, selected, dose, lastIndex = -1, autoFollow = true, cards = [];
 const say = (ko,en) => language === 'ko' ? ko : en;
 const text = key => recipeTranslations[key]?.[language] ?? (language === 'en' ? (english[key] ?? key) : key);
 const time = seconds => { const n = Math.max(0,Math.floor(seconds)); return `${Math.floor(n/60)}:${String(n%60).padStart(2,'0')}`; };
@@ -14,6 +14,7 @@ function prepare() {
 }
 function renderRecipe() {
   document.documentElement.lang = language;
+  $('language').value = language;
   document.querySelectorAll('[data-label]').forEach(el => el.textContent = text(el.dataset.label));
   $('recipe').replaceChildren(...recipes.map(r => { const o = make('option','',text(r.name)); o.value = r.id; return o; })); $('recipe').value = base.id;
   $('dose').value = dose; $('dose-label').textContent = say('원두 양','Coffee Dose');
@@ -86,7 +87,7 @@ window.addEventListener('keydown',e=>{if(['ArrowDown','ArrowUp','PageDown','Page
 // Scroll events include programmatic motion; only user input suspends follow mode.
 setInterval(()=>{if(timer.running){timer.tick();render();}},100);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){timer.tick();render();}});
-async function loadRecipes(){try{const response=await fetch('recipes.json',{cache:'no-cache'});if(!response.ok)throw new Error('Recipe file unavailable');const catalog=await response.json();validateCatalog(catalog);recipes=catalog.recipes;recipeTranslations=catalog.translations;base=recipes[0];dose=base.coffeeGrams;prepare();renderRecipe();}catch(error){$('status').textContent=say('레시피를 읽을 수 없습니다. 새로고침해 주세요.','Unable to load recipes. Please refresh.');console.error(error);}}
+async function loadRecipes(){try{const response=await fetch('/driptime/recipes.json',{cache:'no-cache'});if(!response.ok)throw new Error('Recipe file unavailable');const catalog=await response.json();validateCatalog(catalog);recipes=catalog.recipes;recipeTranslations=catalog.translations;base=recipes[0];dose=base.coffeeGrams;prepare();renderRecipe();}catch(error){$('status').textContent=say('레시피를 읽을 수 없습니다. 새로고침해 주세요.','Unable to load recipes. Please refresh.');console.error(error);}}
 function validateCatalog(catalog) {
   const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   if (catalog.version !== 1 || !catalog.translations || !Array.isArray(catalog.recipes) || !catalog.recipes.length) throw new Error('Invalid catalog');
