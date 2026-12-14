@@ -69,3 +69,5 @@ footer{text-align:center;color:var(--secondary);font-size:11px;padding:24px 0 ma
 .timer-heading-top{display:flex;align-items:center;justify-content:space-between;gap:16px}.timer-heading-top .eyebrow{margin:0}.timer-heading-top select{width:auto;min-height:38px;padding:5px 9px;font-size:12px}
 .control-dock{top:76px}
 @media(max-width:700px){.site-header+.page-heading{margin-top:36px}.site-header~.control-dock{top:64px}}
+
+.nav-links .language-link{padding:4px 8px;border:1px solid currentColor;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em;text-decoration:none}
