@@ -102,9 +102,9 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 </head>
-<body>
-<header><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">홈</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">아이맥스 좌석 점수 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a href="/blog/">블로그</a><a class="language-link" href="/en/" lang="en" aria-label="English version">EN</a></nav></div></header>
-<main class="wrap">
+<body data-site-shell-page="true">
+<header id="site-header" class="site-header" data-site-shell="header"><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">홈</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">아이맥스 좌석 점수 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a href="/blog/">블로그</a><a class="language-link" href="/en/" lang="en" aria-label="English version">EN</a></nav></div></header>
+<main class="wrap" data-site-content tabindex="-1">
 <section class="about" aria-labelledby="about-title">
 <h1 class="about-title" id="about-title">About <strong>The Myla Works</strong></h1>
 <div class="about-feature">
@@ -124,7 +124,8 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 </section>
 
 </main>
-<footer><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">개인정보처리방침</a></div></footer>
+<footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">개인정보처리방침</a></div></footer>
 <script>const portrait=document.getElementById("about-photo"),placeholder=document.getElementById("photo-placeholder");const revealPortrait=()=>{portrait.classList.add("is-loaded");placeholder.hidden=true};if(portrait.complete&&portrait.naturalWidth>0)revealPortrait();else portrait.addEventListener("load",revealPortrait,{once:true});const pm=document.getElementById("project-menu"),pt=pm.querySelector(":scope > a");pt.addEventListener("click",e=>{if(matchMedia("(hover: none)").matches&&!pm.classList.contains("open")){e.preventDefault();pm.classList.add("open");pt.setAttribute("aria-expanded","true")}});document.addEventListener("click",e=>{if(!pm.contains(e.target)){pm.classList.remove("open");pt.setAttribute("aria-expanded","false")}});</script>
+<script defer src="/site-navigation.js"></script>
 </body>
 </html>
