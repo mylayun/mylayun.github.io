@@ -48,11 +48,22 @@ th{background:var(--card);font-weight:700}
 .callout{padding:16px 18px;border-radius:9px;background:var(--card);color:var(--muted);font-size:13px}
 footer{padding:26px 0 36px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 @media(max-width:640px){.wrap{width:calc(100% - 36px)}.nav{height:64px}.logo{font-size:11px;letter-spacing:.09em}.nav a:last-child{font-size:11px}main{padding:42px 0 54px}article{padding:21px 17px}table{font-size:12px}th,td{padding:8px}}
+
+/* Shared shell styling for persistent page navigation */
+.site-header{position:sticky;top:0;z-index:100;border-bottom:1px solid var(--line);background:rgba(253,254,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.site-header .nav{height:76px;display:flex;align-items:center;justify-content:space-between;font-family:"Manrope","Pretendard",sans-serif}
+.brand-lockup{display:flex;align-items:center;gap:14px;min-width:0}.logo{font-size:14px;font-weight:850;letter-spacing:.12em;text-decoration:none;white-space:nowrap;color:var(--text,#242A33)}
+.current-location{border-left:1px solid var(--line);padding-left:12px;color:var(--muted);font-size:12px}
+.nav-links{display:flex;gap:28px;align-items:center;font-size:13px;color:var(--muted)}.nav-links a{text-decoration:none;color:inherit}.nav-links a:hover{color:var(--brand)}
+.project-menu{position:relative}.project-menu>a{display:inline-block}.project-dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:220px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px #242a331a;z-index:120}.project-menu:hover .project-dropdown,.project-menu:focus-within .project-dropdown,.project-menu.open .project-dropdown{display:grid}.project-dropdown a{display:block;padding:11px 12px;border-radius:8px;color:var(--text,#242A33);white-space:nowrap}.project-dropdown a:hover,.project-dropdown a:focus-visible{background:var(--card);color:var(--brand)}
+.nav-links a.language-link{padding:4px 8px;border:1px solid currentColor;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em}
+.site-footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-family:"Manrope","Pretendard",sans-serif;font-size:12px}.site-footer .foot{display:flex;justify-content:space-between;gap:16px}.site-footer a{color:inherit;text-underline-offset:3px}
+@media(max-width:760px){.site-header .nav{height:auto;min-height:64px;gap:12px;flex-wrap:wrap;padding-block:10px}.brand-lockup{gap:8px}.logo{font-size:11px;letter-spacing:.09em}.nav-links{gap:10px;font-size:11px}.site-footer .foot{flex-direction:column}}
 </style>
 </head>
-<body>
-<header class="site-header"><div class="wrap nav"><a class="logo" href="/">THE MYLA WORKS</a><a href="/en/privacy/" lang="en">English</a><a href="/">홈으로</a></div></header>
-<main class="wrap">
+<body data-site-shell-page="true">
+<header id="site-header" class="site-header" data-site-shell="header"><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">개인정보처리방침</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">아이맥스 좌석 점수 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a href="/blog/">블로그</a><a class="language-link" href="/en/" lang="en" aria-label="English version">EN</a></nav></div></header>
+<main class="wrap" data-site-content tabindex="-1">
 <p class="eyebrow">THE MYLA WORKS · PRIVACY</p>
 <h1>개인정보처리방침</h1>
 <p class="updated">시행일 · 최종 수정일: 2026년 12월 14일</p>
@@ -110,6 +121,7 @@ footer{padding:26px 0 36px;border-top:1px solid var(--line);color:var(--muted);f
 <p class="callout">참고: 본 방침은 현재 확인 가능한 사이트 코드와 연결된 서비스에 맞춰 작성했습니다. 제공자의 실제 로그·쿠키 보유 기간과 처리 위치는 운영자가 정할 수 없으며, 제공자별 정책을 확인해야 합니다.</p>
 </article>
 </main>
-<footer><div class="wrap">© THE MYLA WORKS</div></footer>
+<footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">개인정보처리방침</a></div></footer>
+<script defer src="/site-navigation.js"></script>
 </body>
 </html>
