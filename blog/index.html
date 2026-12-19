@@ -37,9 +37,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 </head>
-<body>
-<header class="site-header"><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">블로그</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">IMAX 좌석 추천 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a href="/blog/">블로그</a><a class="language-link" href="/en/blog/" lang="en" aria-label="English version">EN</a></nav></div></header>
-<main>
+<body data-site-shell-page="true">
+<header id="site-header" class="site-header" data-site-shell="header"><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">블로그</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">아이맥스 좌석 점수 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a href="/blog/">블로그</a><a class="language-link" href="/en/" lang="en" aria-label="English version">EN</a></nav></div></header>
+<main data-site-content tabindex="-1">
   <h1>블로그</h1>
   <p class="intro">직접 이용하고 경험한 교통 정보와 가게 이야기를 기록합니다.</p>
 
@@ -59,6 +59,7 @@
     <article><time datetime="2025-01-31">2025년 1월 31일</time><br><a href="https://thani.tistory.com/35">테라로사 부산 수영점 ↗</a></article>
   </section>
 </main>
-<footer class="site-footer"><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">개인정보처리방침</a></div></footer><script>const pm=document.getElementById("project-menu"),pt=pm.querySelector(":scope > a");pt.addEventListener("click",e=>{if(matchMedia("(hover: none)").matches&&!pm.classList.contains("open")){e.preventDefault();pm.classList.add("open");pt.setAttribute("aria-expanded","true")}});document.addEventListener("click",e=>{if(!pm.contains(e.target)){pm.classList.remove("open");pt.setAttribute("aria-expanded","false")}});</script>
+<footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/privacy/">개인정보처리방침</a></div></footer><script>const pm=document.getElementById("project-menu"),pt=pm.querySelector(":scope > a");pt.addEventListener("click",e=>{if(matchMedia("(hover: none)").matches&&!pm.classList.contains("open")){e.preventDefault();pm.classList.add("open");pt.setAttribute("aria-expanded","true")}});document.addEventListener("click",e=>{if(!pm.contains(e.target)){pm.classList.remove("open");pt.setAttribute("aria-expanded","false")}});</script>
+<script defer src="/site-navigation.js"></script>
 </body>
 </html>
