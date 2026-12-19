@@ -3,10 +3,16 @@
   window.__mylaSiteNavigationInstalled = true;
 
   const isShellPath = (pathname) => {
-    const path = pathname.replace(/\\/+/g, "/");
-    return path === "/" || path === "/index.html" ||
-      path === "/en" || path === "/en/" || path === "/en/index.html" ||
-      /^\\/(en\\/)?(projects|blog|videos|privacy)(\\/|\\/index\\.html)?$/.test(path);
+    const withoutIndex = pathname.endsWith("/index.html")
+      ? pathname.slice(0, -11)
+      : pathname;
+    const path = withoutIndex.length > 1 && withoutIndex.endsWith("/")
+      ? withoutIndex.slice(0, -1)
+      : withoutIndex;
+    return new Set([
+      "", "/", "/en", "/projects", "/blog", "/videos", "/privacy",
+      "/en/projects", "/en/blog", "/en/videos", "/en/privacy"
+    ]).has(path);
   };
 
   const shellPage = (doc) =>
