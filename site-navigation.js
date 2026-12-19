@@ -117,9 +117,23 @@
   };
 
   document.addEventListener("click", (event) => {
+    const link = event.target.closest?.("a[href]");
+    const menu = link?.closest(".project-menu");
+    if (!event.defaultPrevented && menu && link.matches(":scope > a") &&
+        matchMedia("(hover: none)").matches && !menu.classList.contains("open")) {
+      event.preventDefault();
+      menu.classList.add("open");
+      link.setAttribute("aria-expanded", "true");
+      return;
+    }
+    if (!menu) {
+      document.querySelectorAll(".project-menu.open").forEach((openMenu) => {
+        openMenu.classList.remove("open");
+        openMenu.querySelector(":scope > a")?.setAttribute("aria-expanded", "false");
+      });
+    }
     if (event.defaultPrevented || event.button !== 0 ||
         event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const link = event.target.closest("a[href]");
     if (!link || link.target && link.target !== "_self" || link.hasAttribute("download")) return;
     const url = new URL(link.href, window.location.href);
     if (url.origin !== window.location.origin || url.hash && url.pathname === window.location.pathname) return;
