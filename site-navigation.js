@@ -119,7 +119,7 @@
   document.addEventListener("click", (event) => {
     const link = event.target.closest?.("a[href]");
     const menu = link?.closest(".project-menu");
-    if (!event.defaultPrevented && menu && link.matches(":scope > a") &&
+    if (!event.defaultPrevented && menu && link === menu.querySelector(":scope > a") &&
         matchMedia("(hover: none)").matches && !menu.classList.contains("open")) {
       event.preventDefault();
       menu.classList.add("open");
