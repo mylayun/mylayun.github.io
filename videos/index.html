@@ -53,6 +53,11 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 .channel-link{display:inline-flex;margin-top:14px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;color:var(--brand);font-size:13px;font-weight:700;text-decoration:none}.channel-link:hover{border-color:var(--brand);background:#fff}
 
 .footer-ad{width:min(calc(100% - 40px),970px);margin:0 auto 24px}.footer-ad .adsbygoogle{display:block;width:100%}
+
+/* Keep the footer display unit in compact banner proportions */
+.footer-ad-slot{width:100%;max-width:320px;height:50px;margin:0 auto}
+@media(min-width:500px){.footer-ad-slot{max-width:468px;height:60px}}
+@media(min-width:800px){.footer-ad-slot{max-width:728px;height:90px}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
@@ -60,7 +65,7 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1804007142918873" crossorigin="anonymous"></script>
 </head><body data-site-shell-page="true"><header id="site-header" class="site-header" data-site-shell="header"><div class="wrap nav"><div class="brand-lockup"><a class="logo" href="/">THE MYLA WORKS</a><span class="current-location">영상</span></div><nav class="nav-links" aria-label="주요 메뉴"><div class="project-menu" id="project-menu"><a href="/projects/" aria-haspopup="true" aria-expanded="false">프로젝트</a><div class="project-dropdown" aria-label="프로젝트 바로가기"><a href="/imax/">아이맥스 좌석 점수 ↗</a><a href="/driptime/">핸드드립 타이머 ↗</a></div></div><a href="/videos/">영상</a><a href="/blog/">블로그</a><a class="language-link" href="/en/" lang="en" aria-label="English version">EN</a></nav></div></header><main class="wrap page" data-site-content tabindex="-1"><div class="eyebrow">VIDEOS</div><h1>영상</h1><p class="page-intro">유튜브 영상과 앞으로 만들 콘텐츠를 주제별로 모읍니다.</p><div class="note"><p>아직 게시된 영상은 없어요. 새 영상은 이 페이지에 모아둘게요.</p><a class="channel-link" href="https://www.youtube.com/@TheMylaWokrs" target="_blank" rel="noopener noreferrer">YouTube 채널 방문하기 ↗</a><a class="channel-link" href="https://www.instagram.com/themylaworks/" target="_blank" rel="noopener noreferrer">Instagram 방문하기 ↗</a></div></main><footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="footer-ad" aria-label="Advertisement">
   <!-- footer -->
-  <ins class="adsbygoogle"
+  <ins class="adsbygoogle footer-ad-slot"
       style="display:block"
       data-ad-client="ca-pub-1804007142918873"
       data-ad-slot="7279405271"
