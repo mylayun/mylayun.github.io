@@ -71,3 +71,8 @@ footer{text-align:center;color:var(--secondary);font-size:11px;padding:24px 0 ma
 @media(max-width:700px){.site-header+.page-heading{margin-top:36px}.site-header~.control-dock{top:64px}}
 
 .nav-links .language-link{padding:4px 8px;border:1px solid currentColor;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em;text-decoration:none}
+
+/* Keep the footer display unit in compact banner proportions */
+.footer-ad-slot{width:100%;max-width:320px;height:50px;margin:0 auto}
+@media(min-width:500px){.footer-ad-slot{max-width:468px;height:60px}}
+@media(min-width:800px){.footer-ad-slot{max-width:728px;height:90px}}
