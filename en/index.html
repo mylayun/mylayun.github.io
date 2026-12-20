@@ -96,6 +96,8 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 .wrap{width:min(100% - 36px,560px)}.nav{height:auto;min-height:64px;gap:12px;flex-wrap:wrap;padding-block:10px}.brand-lockup{gap:8px}.logo{font-size:11px;letter-spacing:.09em}.current-location{padding-left:8px;font-size:10px}.nav-links{gap:10px;font-size:11px}.hero{padding:78px 0 64px}.hero p{font-size:15px}.section{padding:48px 0}.grid{grid-template-columns:1fr}.card{min-height:170px}.card h3{margin-top:24px}.writing{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}footer .foot{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 .nav-links a.language-link{padding:4px 8px;border:1px solid currentColor;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em}
+
+.footer-ad{width:min(calc(100% - 40px),970px);margin:0 auto 24px}.footer-ad .adsbygoogle{display:block;width:100%}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -124,7 +126,19 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 </section>
 
 </main>
-<footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/en/privacy/">Privacy</a></div></footer>
+<footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="footer-ad" aria-label="Advertisement">
+  <!-- footer -->
+  <ins class="adsbygoogle"
+      style="display:block"
+      data-ad-client="ca-pub-1804007142918873"
+      data-ad-slot="7279405271"
+      data-ad-format="auto"
+      data-full-width-responsive="true"></ins>
+  <script>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</div>
+<div class="wrap foot"><span>© THE MYLA WORKS</span><a href="/en/privacy/">Privacy</a></div></footer>
 <script>const portrait=document.getElementById("about-photo"),placeholder=document.getElementById("photo-placeholder");const revealPortrait=()=>{portrait.classList.add("is-loaded");placeholder.hidden=true};if(portrait.complete&&portrait.naturalWidth>0)revealPortrait();else portrait.addEventListener("load",revealPortrait,{once:true});const pm=document.getElementById("project-menu"),pt=pm.querySelector(":scope > a");pt.addEventListener("click",e=>{if(matchMedia("(hover: none)").matches&&!pm.classList.contains("open")){e.preventDefault();pm.classList.add("open");pt.setAttribute("aria-expanded","true")}});document.addEventListener("click",e=>{if(!pm.contains(e.target)){pm.classList.remove("open");pt.setAttribute("aria-expanded","false")}});</script>
 <script defer src="/site-navigation.js"></script>
 </body>
