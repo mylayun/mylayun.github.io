@@ -99,6 +99,11 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 .nav-links a.language-link{padding:4px 8px;border:1px solid currentColor;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em}
 
 .footer-ad{width:min(calc(100% - 40px),970px);margin:0 auto 24px}.footer-ad .adsbygoogle{display:block;width:100%}
+
+/* Keep the footer display unit in compact banner proportions */
+.footer-ad-slot{width:100%;max-width:320px;height:50px;margin:0 auto}
+@media(min-width:500px){.footer-ad-slot{max-width:468px;height:60px}}
+@media(min-width:800px){.footer-ad-slot{max-width:728px;height:90px}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,7 +134,7 @@ footer .foot{display:flex;justify-content:space-between;gap:16px}
 </main>
 <footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="footer-ad" aria-label="Advertisement">
   <!-- footer -->
-  <ins class="adsbygoogle"
+  <ins class="adsbygoogle footer-ad-slot"
       style="display:block"
       data-ad-client="ca-pub-1804007142918873"
       data-ad-slot="7279405271"
