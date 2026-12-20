@@ -61,6 +61,11 @@ footer{padding:26px 0 36px;border-top:1px solid var(--line);color:var(--muted);f
 @media(max-width:760px){.site-header .nav{height:auto;min-height:64px;gap:12px;flex-wrap:wrap;padding-block:10px}.brand-lockup{gap:8px}.logo{font-size:11px;letter-spacing:.09em}.nav-links{gap:10px;font-size:11px}.site-footer .foot{flex-direction:column}}
 
 .footer-ad{width:min(calc(100% - 40px),970px);margin:0 auto 24px}.footer-ad .adsbygoogle{display:block;width:100%}
+
+/* Keep the footer display unit in compact banner proportions */
+.footer-ad-slot{width:100%;max-width:320px;height:50px;margin:0 auto}
+@media(min-width:500px){.footer-ad-slot{max-width:468px;height:60px}}
+@media(min-width:800px){.footer-ad-slot{max-width:728px;height:90px}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1804007142918873" crossorigin="anonymous"></script>
 </head>
@@ -126,7 +131,7 @@ footer{padding:26px 0 36px;border-top:1px solid var(--line);color:var(--muted);f
 </main>
 <footer id="site-footer" class="site-footer" data-site-shell="footer"><div class="footer-ad" aria-label="Advertisement">
   <!-- footer -->
-  <ins class="adsbygoogle"
+  <ins class="adsbygoogle footer-ad-slot"
       style="display:block"
       data-ad-client="ca-pub-1804007142918873"
       data-ad-slot="7279405271"
